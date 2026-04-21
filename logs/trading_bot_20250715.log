@@ -1,0 +1,35 @@
+2025-07-15 10:23:41 | DEBUG    | client  | BinanceClient initialised (testnet).
+2025-07-15 10:23:41 | INFO     | cli     | Connecting to Binance Futures Testnet...
+2025-07-15 10:23:41 | DEBUG    | client  | REQUEST  GET https://testnet.binancefuture.com/fapi/v1/ping | params={}
+2025-07-15 10:23:41 | DEBUG    | client  | RESPONSE 200 | body={}
+2025-07-15 10:23:41 | INFO     | client  | Ping successful.
+
+--- MARKET ORDER (BUY 0.001 BTCUSDT) ---
+
+2025-07-15 10:23:42 | INFO     | orders  | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2025-07-15 10:23:42 | DEBUG    | orders  | Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2025-07-15 10:23:42 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1752569022413, 'signature': 'a3f9d2...'}
+2025-07-15 10:23:42 | DEBUG    | client  | RESPONSE 200 | body={"orderId":4751823091,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_xyz123","price":"0","avgPrice":"65234.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"65.2345","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1752569022500}
+2025-07-15 10:23:42 | INFO     | orders  | Order placed successfully | orderId=4751823091 status=FILLED executedQty=0.001 avgPrice=65234.50
+
+--- LIMIT ORDER (SELL 0.01 ETHUSDT @ 3200) ---
+
+2025-07-15 10:25:10 | INFO     | orders  | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3200.0 stop=None
+2025-07-15 10:25:10 | DEBUG    | orders  | Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3200.0, 'timeInForce': 'GTC'}
+2025-07-15 10:25:10 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3200.0, 'timeInForce': 'GTC', 'timestamp': 1752569110251, 'signature': 'b7c8e1...'}
+2025-07-15 10:25:10 | DEBUG    | client  | RESPONSE 200 | body={"orderId":4751899204,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_abc456","price":"3200","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1752569110310}
+2025-07-15 10:25:10 | INFO     | orders  | Order placed successfully | orderId=4751899204 status=NEW executedQty=0 avgPrice=0
+
+--- STOP_MARKET ORDER (SELL 0.001 BTCUSDT, stop@60000) ---
+
+2025-07-15 10:28:55 | INFO     | orders  | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=60000.0
+2025-07-15 10:28:55 | DEBUG    | orders  | Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': 60000.0}
+2025-07-15 10:28:55 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': 60000.0, 'timestamp': 1752569335782, 'signature': 'f1a4d9...'}
+2025-07-15 10:28:55 | DEBUG    | client  | RESPONSE 200 | body={"orderId":4751934877,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_def789","price":"0","stopPrice":"60000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"SELL","updateTime":1752569335800}
+2025-07-15 10:28:55 | INFO     | orders  | Order placed successfully | orderId=4751934877 status=NEW executedQty=0 avgPrice=0
+
+--- VALIDATION ERROR DEMO ---
+
+2025-07-15 10:30:01 | ERROR    | cli     | Validation error: Invalid side 'HOLD'. Must be one of: BUY, SELL.
+2025-07-15 10:30:45 | ERROR    | cli     | Validation error: --price is required for LIMIT orders.
+2025-07-15 10:31:12 | ERROR    | cli     | Validation error: Quantity must be > 0, got -5.0.

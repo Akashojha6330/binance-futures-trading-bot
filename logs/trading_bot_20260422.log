@@ -1,0 +1,28 @@
+2026-04-22 02:22:19 | DEBUG    | client | BinanceClient initialised (testnet).
+2026-04-22 02:22:19 | DEBUG    | client | REQUEST  GET https://demo-fapi.binance.com/fapi/v1/ping | params={}
+2026-04-22 02:22:20 | DEBUG    | client | RESPONSE 200 | body={}
+2026-04-22 02:22:20 | INFO     | client | Ping successful.
+2026-04-22 02:22:20 | INFO     | orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-22 02:22:20 | DEBUG    | orders | Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 02:22:20 | DEBUG    | client | REQUEST  POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776804740568, 'signature': '458d6f4bf3783cf96872518f17a4a4a82fc4796603a341f943599d80f50adc00'}
+2026-04-22 02:22:20 | DEBUG    | client | RESPONSE 400 | body={"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-04-22 02:22:20 | ERROR    | client | API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-04-22 02:22:20 | ERROR    | cli | Order failed: API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-04-22 02:26:15 | DEBUG    | client | BinanceClient initialised (testnet).
+2026-04-22 02:26:15 | DEBUG    | client | REQUEST  GET https://demo-fapi.binance.com/fapi/v1/ping | params={}
+2026-04-22 02:26:16 | DEBUG    | client | RESPONSE 200 | body={}
+2026-04-22 02:26:16 | INFO     | client | Ping successful.
+2026-04-22 02:26:16 | INFO     | orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stop=None
+2026-04-22 02:26:16 | DEBUG    | orders | Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 02:26:16 | DEBUG    | client | REQUEST  POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776804976905, 'recvWindow': 10000, 'signature': '22f29925c83fdabfe12a55c683d4d84b1bdd0f9123381fc19184eb8197867d65'}
+2026-04-22 02:26:17 | DEBUG    | client | RESPONSE 200 | body={"orderId":13058943568,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"ZkJ48U0zqcrOL8k18zFQGX","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-22 02:26:17 | INFO     | orders | Order placed successfully | orderId=13058943568 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-04-22 02:27:09 | DEBUG    | client | BinanceClient initialised (testnet).
+2026-04-22 02:27:09 | DEBUG    | client | REQUEST  GET https://demo-fapi.binance.com/fapi/v1/ping | params={}
+2026-04-22 02:27:10 | DEBUG    | client | RESPONSE 200 | body={}
+2026-04-22 02:27:10 | INFO     | client | Ping successful.
+2026-04-22 02:27:10 | INFO     | orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=80000.0 stop=None
+2026-04-22 02:27:10 | DEBUG    | orders | Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 80000.0, 'timeInForce': 'GTC'}
+2026-04-22 02:27:10 | DEBUG    | client | REQUEST  POST https://demo-fapi.binance.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 80000.0, 'timeInForce': 'GTC', 'timestamp': 1776805030464, 'recvWindow': 10000, 'signature': '1cfa311564d0f6f2a49eb20d4793bd48e21c110de3cb42723c7b1c902eeedfe1'}
+2026-04-22 02:27:10 | DEBUG    | client | RESPONSE 200 | body={"orderId":13058945766,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"s80vX48rYzXoIdak643Bwt","price":"80000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-04-22 02:27:10 | INFO     | orders | Order placed successfully | orderId=13058945766 status=NEW executedQty=0.0000 avgPrice=0.00

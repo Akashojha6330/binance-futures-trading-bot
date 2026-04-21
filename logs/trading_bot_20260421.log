@@ -1,0 +1,4 @@
+2026-04-21 20:47:18 | DEBUG    | client | BinanceClient initialised (testnet).
+2026-04-21 20:47:18 | DEBUG    | client | REQUEST  GET https://demo-fapi.binance.com/fapi/v1/ping | params={}
+2026-04-21 20:47:19 | DEBUG    | client | RESPONSE 403 | body=Host not in allowlist
+2026-04-21 20:47:19 | ERROR    | client | Non-JSON response: Host not in allowlist
